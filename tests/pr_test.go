@@ -173,12 +173,11 @@ func setupOptionsCrossaccountsExample(t *testing.T, prefix string) *testhelper.T
 		"ibmcloud_api_key_account_a": ibmCloudApiKeyA,
 		"ibmcloud_api_key_account_b": ibmCloudApiKeyB,
 		"transit_gateway_name":       fmt.Sprintf("%s-%s", options.Prefix, "crosstg"),
-		"region_account_a":           permanentResources["tg_crossaccount_vpc_region"],
-		"region_account_b":           permanentResources["tg_crossaccount_vpc_region"],
+		"region_account_a":           options.Region,
+		"region_account_b":           options.Region,
 		"prefix_account_a":           fmt.Sprintf("%s-%s", options.Prefix, "a"),
-		"existing_vpc_crn_account_b": permanentResources["tg_crossaccount_vpc_crn"],
+		"prefix_account_b":           fmt.Sprintf("%s-%s", options.Prefix, "b"),
 		"resource_group_account_a":   options.ResourceGroup,
-		"resource_group_account_b":   permanentResources["tg_crossaccount_rg"],
 	}
 
 	return options
